@@ -29,7 +29,7 @@
 
 <table>
   <tr>
-    <td height="120">
+    <td height="160">
       <p>Full Stack Developer with 2+ years of experience building customer-facing SaaS products in startup teams. I’ve contributed to landing-page builders, CRM and campaign platforms, and workflow automation using technologies including React, Next.js, TypeScript, Node.js, and MongoDB.</p>
       <p>I also build personal AI applications and developer tools, including a code review agent, a cited-answer engine, and reusable web libraries. I’m interested in AI product engineering and intelligent developer tooling.</p>
     </td>
@@ -38,9 +38,9 @@
 
 <table>
   <tr>
-    <td height="190">
+    <td height="160">
       <p><strong>Building</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/nanodes">Nanodes</a> — a TypeScript library for animated glyph text and SVG silhouettes on the web.</p>
-      <p><strong>Building</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/perplexity">Perplexity</a> — a full-stack AI answer engine that searches the web, generates cited answers, and supports follow-up questions.</p>
+      <!-- <p><strong>Building</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/perplexity">Perplexity</a> — a full-stack AI answer engine that searches the web, generates cited answers, and supports follow-up questions.</p> -->
       <p><strong>Shipping</strong> &rarr; <a href="https://www.npmjs.com/package/server-active-indicator">server-active-indicator</a> — a zero-dependency npm package that lets users know when a free-tier backend is waking up.</p>
       <p><strong>Exploring</strong> &rarr; frontier models, coding agents, and AI-assisted development workflows — where they add value and where careful engineering judgment still matters.</p>
     </td>
