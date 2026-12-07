@@ -29,7 +29,7 @@
 
 <table>
   <tr>
-    <td height="160">
+    <td height="140">
       <p>Full Stack Developer with 2+ years of experience building customer-facing SaaS products in startup teams. I’ve contributed to landing-page builders, CRM and campaign platforms, and workflow automation using technologies including React, Next.js, TypeScript, Node.js, and MongoDB.</p>
       <p>I also build personal AI applications and developer tools, including a code review agent, a cited-answer engine, and reusable web libraries. I’m interested in AI product engineering and intelligent developer tooling.</p>
     </td>
