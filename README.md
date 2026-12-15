@@ -38,9 +38,9 @@
 
 <table>
   <tr>
-    <td height="160">
+    <td height="150">
       <!-- <p><strong>Building</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/nanodes">Nanodes</a> — a TypeScript library for animated glyph text and SVG silhouettes on the web.</p> -->
-      <p><strong>Building</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/perplexity">Perplexity</a> — a full-stack AI answer engine that searches the web, generates cited answers, and supports follow-up questions.</p>
+      <p><strong>Building</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/perplexity">Perplexity</a> — an AI answer engine that searches the web, generates cited answers, and supports follow-up questions.</p>
       <!-- <p><strong>Shipping</strong> &rarr; <a href="https://www.npmjs.com/package/server-active-indicator">server-active-indicator</a> — a zero-dependency npm package that lets users know when a free-tier backend is waking up.</p> -->
       <p><strong>Shipping</strong> &rarr; <a href="https://github.com/Kashif-Rezwi/nanodes">Nanodes</a> — a TypeScript library for animated glyph text and SVG silhouettes on the web.</p>
       <p><strong>Exploring</strong> &rarr; frontier models, coding agents, and AI-assisted development workflows — where they add value and where careful engineering judgment still matters.</p>
